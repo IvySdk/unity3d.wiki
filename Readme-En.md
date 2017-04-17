@@ -200,7 +200,6 @@ RiseSdk.Instance.Pay(billId);
 Reward Ads is video ads that when the player saw it, you will give him some golds/items/diamonds etc.
 
 •	If you want to use video reward ads, then you should follow this:
-when you want to use reward ad, then you should do:
 void InitListeners() {
   RiseSdkListener.OnRewardAdEvent -= GetFreeCoin;
   RiseSdkListener.OnRewardAdEvent += GetFreeCoin;
