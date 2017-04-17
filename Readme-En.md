@@ -354,7 +354,6 @@ string path = RiseSdk.Instance.CacheUrl("http://img.google.com/xxxxxx.png");
 If you want to cache an url and get a callback from system, you can follow this:
 
 •	Define callback function
-define callback
 const int TAG_BITMAP = 1;
 void InitListeners() {
   RiseSdkListener.OnCacheUrlResult -= OnCacheUrl;
